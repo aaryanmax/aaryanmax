@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="184" viewBox="0 0 900 184" role="img" aria-labelledby="hero-title-light hero-desc-light">
+  <title id="hero-title-light">Aaryan Kumar — AIML &amp; Full-Stack Engineer</title>
+  <desc id="hero-desc-light">B.Tech AIML at USAR, GGSIPU (mid-2028), India. Multimodal AI, agentic systems, and full-stack software. Open to AI/ML roles and open source.</desc>
+  <defs>
+    <pattern id="dotgrid-light" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#d8dee4" />
+    </pattern>
+    <clipPath id="hero-clip-light">
+      <rect x="0.5" y="0.5" width="899" height="183" rx="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hero-clip-light)">
+    <rect x="0" y="0" width="900" height="184" fill="#f6f8fa" />
+    <rect x="0" y="0" width="900" height="184" fill="url(#dotgrid-light)" opacity="0.85" />
+    <rect x="0" y="0" width="900" height="3" fill="#d97706" />
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="183" rx="12" fill="none" stroke="#d0d7de" stroke-width="1" />
+
+  <!-- Top row: Eyebrow + Status Pill -->
+  <text x="40" y="50" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="11.5" font-weight="500" letter-spacing="1.4" fill="#d97706">USAR, GGSIPU  &#183;  INDIA  &#183;  MID-2028</text>
+
+  <g transform="translate(646, 31)">
+    <rect x="0" y="0" width="214" height="28" rx="14" fill="#dafbe1" stroke="#aceebb" stroke-width="1" />
+    <circle cx="16" cy="14" r="4" fill="#1a7f37" />
+    <text x="28" y="18.2" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="600" fill="#116329">Open to AI/ML roles &amp; OSS</text>
+  </g>
+
+  <!-- Primary Display Name -->
+  <text x="40" y="108" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="42" font-weight="700" letter-spacing="-1.2" fill="#1f2328">Aaryan Kumar</text>
+  <text x="334" y="108" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="14" font-weight="400" fill="#6e7781">@aaryanmax</text>
+
+  <!-- Positioning line -->
+  <text x="40" y="142" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="16" font-weight="400" fill="#57606a">Multimodal AI  &#183;  Agentic Systems  &#183;  Full-Stack Engineering</text>
+
+  <!-- Bottom-right domain marker -->
+  <text x="860" y="142" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="12" fill="#6e7781">aaryankumar.dev</text>
+</svg>

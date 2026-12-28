@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="122" viewBox="0 0 900 122" role="img" aria-labelledby="tel-title-dark tel-desc-dark">
+  <title id="tel-title-dark">GitHub Live Snapshot — aaryanmax</title>
+  <desc id="tel-desc-dark">Contributions in the last year: 243. Public repositories: 9. Languages: Python 53%, TypeScript 38%, JS 5%, HTML 2%, Other 3%. Updated 2026-12-28.</desc>
+  <defs>
+    <clipPath id="bar-clip-dark">
+      <rect x="408" y="58" width="452" height="10" rx="5" />
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="121" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+
+  <!-- Column 1: Contributions -->
+  <text x="40" y="39" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="10.5" font-weight="500" letter-spacing="1.1" fill="#7d8590">CONTRIBUTIONS (1Y)</text>
+  <text x="40" y="84" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="34" font-weight="700" letter-spacing="-1" fill="#e6edf3">243</text>
+
+  <line x1="226" y1="26" x2="226" y2="96" stroke="#21262d" stroke-width="1" />
+
+  <!-- Column 2: Public Repos -->
+  <text x="256" y="39" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="10.5" font-weight="500" letter-spacing="1.1" fill="#7d8590">PUBLIC REPOS</text>
+  <text x="256" y="84" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="34" font-weight="700" letter-spacing="-1" fill="#e6edf3">9</text>
+
+  <line x1="378" y1="26" x2="378" y2="96" stroke="#21262d" stroke-width="1" />
+
+  <!-- Column 3: Language Distribution -->
+  <text x="408" y="39" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="10.5" font-weight="500" letter-spacing="1.1" fill="#7d8590">CODEBASE MIX (PUBLIC, NON-FORK)</text>
+  <text x="860" y="39" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="10" fill="#7d8590">Updated 2026-12-28</text>
+
+  <rect x="408" y="58" width="452" height="10" rx="5" fill="#21262d" />
+  <g clip-path="url(#bar-clip-dark)">
+    <rect x="408.0" y="58" width="238.1" height="10" fill="#3572A5" /><rect x="646.1" y="58" width="173.3" height="10" fill="#3178C6" /><rect x="819.4" y="58" width="20.4" height="10" fill="#d29922" /><rect x="839.9" y="58" width="7.8" height="10" fill="#e34c26" /><rect x="847.7" y="58" width="12.3" height="10" fill="#6e7681" />
+  </g>
+  <circle cx="412.0" cy="90" r="3.5" fill="#3572A5" /><text x="420.0" y="94" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="11" fill="#8b949e">Python 53%</text><circle cx="501.0" cy="90" r="3.5" fill="#3178C6" /><text x="509.0" y="94" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="11" fill="#8b949e">TypeScript 38%</text><circle cx="617.6" cy="90" r="3.5" fill="#d29922" /><text x="625.6" y="94" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="11" fill="#8b949e">JS 5%</text><circle cx="672.1" cy="90" r="3.5" fill="#e34c26" /><text x="680.1" y="94" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="11" fill="#8b949e">HTML 2%</text><circle cx="740.4" cy="90" r="3.5" fill="#6e7681" /><text x="748.4" y="94" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="11" fill="#8b949e">Other 3%</text>
+</svg>
