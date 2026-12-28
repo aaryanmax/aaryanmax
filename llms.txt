@@ -1,0 +1,71 @@
+# Aaryan Kumar (aaryanmax)
+
+> B.Tech in Artificial Intelligence & Machine Learning at USAR, GGSIPU (expected graduation: mid-2028). Builds multimodal retrieval systems, agentic AI workflows, and full-stack software. Open to AI/ML engineering opportunities and open-source collaboration.
+
+## Profile
+
+- Name: Aaryan Kumar
+- GitHub: https://github.com/aaryanmax
+- Degree: B.Tech in Artificial Intelligence & Machine Learning (AIML)
+- Institution: University School of Automation & Robotics (USAR), GGSIPU
+- Expected Graduation: Mid-2028
+- Availability: Open to AI/ML engineering opportunities and open-source collaboration
+- Portfolio: https://aaryankumar.dev/
+- Email: hello@aaryankumar.dev
+
+## Core Competencies
+
+- Languages: Python, TypeScript, JavaScript, C, R, Dart, SQL
+- AI / ML & Retrieval: Multimodal Retrieval (ColPali), Computer Vision (YOLO, OCR), Agentic AI Systems, LLM Evaluation, Explainable ML (Random Forest), Scientific Computing (NumPy, SciPy, NetworkX)
+- Web & Mobile: FastAPI, React, Vite, HTML5, CSS3, Flutter, Streamlit
+- Data, Infrastructure & Tooling: MySQL, Docker, Git, GitHub Actions, Makefile, Shell, Figma, VS Code
+
+## Selected Projects
+
+- **ChronoVision AI** — https://github.com/aaryanmax/sih
+  - Category: Multimodal Video Retrieval Engine
+  - Stack: Python, TypeScript, ColPali, YOLO, OCR, Gemini, Docker, Makefile
+  - Summary: Sub-second temporal video search combining late-interaction token-to-patch retrieval, speech transcripts, OCR overlay text, YOLO object detection, and dual-model Gemini reranking.
+  - License: Apache-2.0 (declared in README badge)
+
+- **LLooM Analysis** — https://github.com/aaryanmax/lloom
+  - Category: Empirical ML Research Re-implementation
+  - Stack: Python, Jupyter Notebook, Streamlit
+  - Summary: Sample-complexity analysis and empirical re-implementation of LLM concept induction targeting LLooM (Lam et al., CHI 2024, arXiv:2404.12259), with a 125-cell experiment suite, 6 charts, Streamlit dashboard, written report, and 8-slide deck.
+
+- **Crowd Flow Optimiser** — https://github.com/aaryanmax/crowdmanagement
+  - Category: Real-Time Simulation & Optimization Engine
+  - Stack: Python 3.11+, FastAPI, React, TypeScript, NetworkX, SciPy, NumPy, Docker
+  - Summary: Combines Social Force Model physics, Fruin Level-of-Service (LOS) density tracking, and LLM constraint decoding for crowd prediction and dynamic rerouting in large-scale venues.
+  - License: MIT
+
+- **Sherlock DB** — https://github.com/aaryanmax/sherlockdb
+  - Category: Autonomous Data IDE & Steward (GDG Cloud Hackfest 2.0)
+  - Stack: TypeScript, Python, Agentic Workflows
+  - Summary: Intelligent data dictionary agent featuring real-time FinOps tracking and LLM confidence guardrails.
+
+- **CiviNigrani** — https://github.com/aaryanmax/civinigrani
+  - Category: Governance Intelligence Platform
+  - Stack: Python, Shell, ML Forecasting
+  - Summary: Analyzes public policy delivery gaps in the Uttar Pradesh Public Distribution System (PDS) using delivery gap analysis, ML forecasting, and grievance signal mining.
+  - License: MIT
+
+- **Residua** — https://github.com/aaryanmax/residuav2
+  - Category: Multi-Agent AI System
+  - Stack: Python 3.10+, React, Vite, JavaScript, Shell
+  - Summary: Hub-and-spoke multi-agent industrial symbiosis engine matching segregated waste composition to industrial procurement manifests.
+  - License: MIT
+
+- **FedEx Smart Collect** — https://github.com/aaryanmax/FedEx_Smart_Collect
+  - Category: Predictive & Explainable ML (FedEx SMART Hackathon 2025, IITM)
+  - Stack: Python, Random Forest, Explainable AI
+  - Summary: Proactive DCA management with Random Forest propensity-to-pay scoring (0-100%), SHAP-like feature importance explanations, and audit-logged workflows.
+  - License: MIT
+
+## Links
+
+- Portfolio: https://aaryankumar.dev/
+- GitHub: https://github.com/aaryanmax
+- LinkedIn: https://www.linkedin.com/in/im-aaryan
+- YouTube: https://www.youtube.com/@lonercoder
+- Email: mailto:hello@aaryankumar.dev

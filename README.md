@@ -1,66 +1,42 @@
-# 🙏 Namaste, I'm Aaryan :)
+# Aaryan Kumar
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1900&pause=210&color=F7F7F7&multiline=true&repeat=false&width=650&lines=%F0%9F%92%BB+A+Passionate+Computer+Science+Undergrad;%F0%9F%A7%91%E2%80%8D%F0%9F%8E%93+B.Tech+in+AIML+at+USAR+GGSIPU)](https://git.io/typing-svg)
-<br><br>
+B.Tech in Artificial Intelligence & Machine Learning at USAR, GGSIPU (graduating mid-2028). I build multimodal retrieval systems, agentic AI workflows, and full-stack software—open to AI/ML engineering opportunities and open-source collaboration.
 
-## 🛠️ Languages & Tools I Use:
+[Portfolio](https://aaryankumar.dev/) · [LinkedIn](https://www.linkedin.com/in/im-aaryan) · [YouTube](https://www.youtube.com/@lonercoder) · [hello@aaryankumar.dev](mailto:hello@aaryankumar.dev)
 
-<div align="center"><br>
+---
 
-[![Python](https://skillicons.dev/icons?i=py)](https://www.python.org)
-[![C](https://skillicons.dev/icons?i=c)](https://en.wikipedia.org/wiki/C_(programming_language))
-[![R](https://skillicons.dev/icons?i=r)](https://www.r-project.org)
-[![HTML5](https://skillicons.dev/icons?i=html)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://skillicons.dev/icons?i=css)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![MySQL](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com)
-[![Flutter](https://skillicons.dev/icons?i=flutter)](https://flutter.dev)
-[![Dart](https://skillicons.dev/icons?i=dart)](https://dart.dev)
-[![Figma](https://skillicons.dev/icons?i=figma)](https://www.figma.com)
-[![VS Code](https://skillicons.dev/icons?i=vscode)](https://code.visualstudio.com)
-</div>
+## Selected Systems & Research
 
-## 📡 Let's Connect:
+| Project | What It Does | Core Stack | License |
+| :--- | :--- | :--- | :--- |
+| **[ChronoVision AI](https://github.com/aaryanmax/sih)** | Sub-second multimodal temporal video search using late-interaction retrieval, object detection, OCR, and dual-model reranking | Python, TypeScript, ColPali, YOLO, OCR, Gemini, Docker | Apache-2.0 *(badge)* |
+| **[LLooM Analysis](https://github.com/aaryanmax/lloom)** | Empirical re-implementation & sample-complexity study of LLM concept induction (*Lam et al., CHI 2024*, `arXiv:2404.12259`) with a 125-cell experiment suite, report, and dashboard | Python, Jupyter, Streamlit, PAC Learning / VC Theory | — |
+| **[Crowd Flow Optimiser](https://github.com/aaryanmax/crowdmanagement)** | Real-time crowd simulation, Fruin LOS density tracking, and dynamic rerouting engine for large venues | Python 3.11+, FastAPI, React, TypeScript, NetworkX, SciPy, NumPy, Docker | MIT |
+| **[Sherlock DB](https://github.com/aaryanmax/sherlockdb)** | Autonomous data IDE & intelligent data dictionary agent with FinOps tracking and LLM confidence guardrails *(GDG Cloud Hackfest 2.0)* | TypeScript, Python, Agentic Workflows | — |
+| **[CiviNigrani](https://github.com/aaryanmax/civinigrani)** | Governance intelligence platform analyzing UP Public Distribution System (PDS) delivery gaps via ML forecasting and grievance signal mining | Python, Shell, ML Forecasting | MIT |
+| **[Residua](https://github.com/aaryanmax/residuav2)** | Multi-agent hub-and-spoke industrial symbiosis engine matching segregated waste streams to industrial procurement manifests | Python 3.10+, React, Vite, Multi-Agent AI | MIT |
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/im-aaryan)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/instagram)
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@lonercoder)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aaryanmax)
-<br>
-<hr>
+*Also built: [FedEx Smart Collect](https://github.com/aaryanmax/FedEx_Smart_Collect) (MIT, Python) — explainable Random Forest propensity-to-pay scoring and audit-logged workflows for FedEx SMART Hackathon 2025 (IITM).*
 
-#### **Stack :**&nbsp;
-[![Python](https://img.shields.io/badge/-Python-3776AB?style=popout&logo=python&logoColor=white)](https://www.python.org)&nbsp;
-[![C](https://img.shields.io/badge/-C-00599C?style=popout&logo=c&logoColor=white)](https://en.wikipedia.org/wiki/C_(programming_language))&nbsp;
-[![Git](https://img.shields.io/badge/-Git-F05032?style=popout&logo=git&logoColor=white)](https://git-scm.com)&nbsp;
-[![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=popout&logo=openai&logoColor=white)](https://chat.openai.com)
-<br><br><hr>
+## Technical Stack
 
-###### *Ps-This is gonna take a while to get moving ;_;
-<!-- GitHub Snake Game -->
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | Python, TypeScript, JavaScript, C, R, Dart, SQL |
+| **AI / ML & Retrieval** | Multimodal Retrieval (ColPali), Computer Vision (YOLO, OCR), Agentic AI Systems, LLM Evaluation, Explainable ML (Random Forest), Scientific Computing (NumPy, SciPy, NetworkX) |
+| **Web & Mobile** | FastAPI, React, Vite, HTML5, CSS3, Flutter, Streamlit |
+| **Data, Infra & Tooling** | MySQL, Docker, Git, GitHub Actions, Makefile, Shell, Figma, VS Code |
+
+## Engineering Focus
+
+- Reproducible ML research, clear documentation, Dockerized quick-starts, and end-to-end systems engineering.
+- More write-ups and projects at **[aaryankumar.dev](https://aaryankumar.dev/)**.
+
+---
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aaryanmax/aaryanmax/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aaryanmax/aaryanmax/output/github-snake.svg" />
-  <img alt="github snake animation" src="https://raw.githubusercontent.com/aaryanmax/aaryanmax/output/github-snake.svg" />
+  <img width="100%" alt="GitHub contribution snake animation for aaryanmax" src="https://raw.githubusercontent.com/aaryanmax/aaryanmax/output/github-snake.svg" />
 </picture>
-
-![Snake GIF](https://raw.githubusercontent.com/aaryanmax/aaryanmax/output/ocean.gif)
-
-
-
-[![roadmap.sh](https://roadmap.sh/card/tall/67e51043616abc6b0b7a85c4?variant=dark)](https://roadmap.sh)
-
-
-
-
-<!--
-**aaryanmax/aaryanmax** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-Here are some ideas to get you started:
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
